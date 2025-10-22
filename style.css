@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+h1{
+    color:#336699;
+    font-family:"Roboto","Slab";
+    
+}
+h3{
+    font-family: 'Courier New', Courier, monospace;                                                                                         
+    letter-spacing: 2px;
+    color: #336699;
+    font-size: 14px;
+}
+body{
+    width: 100%;
+    margin-right: 30px;
+    line-height: 1.6;
+    padding: 0 20px;
+}
+h4{ font-family: Arial, Helvetica, sans-serif;
+    color: #003366;
+}
+p{
+    margin-right:30px;
+}
